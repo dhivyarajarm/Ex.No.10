@@ -1,7 +1,7 @@
 # **Ex. No. 10: Content Creation (Reports, Articles, Case Studies, etc.) Using Prompt Patterns**
 
-**Reg. No.:** 212225040076
-**NAME : DHIVYA R
+## Reg. No.:  212225040076
+## NAME : DHIVYA R
 
 ---
 
